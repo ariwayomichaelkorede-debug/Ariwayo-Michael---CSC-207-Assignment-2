@@ -1,52 +1,51 @@
-Celsius to Fahrenheit Converter
+# Prime Number Checker (C++)
 
-Project Description
+## Description
 
-This is a simple C++ program that converts temperature from Celsius to Fahrenheit. It accepts a temperature value from the user in Celsius, performs the conversion, and displays the equivalent temperature in Fahrenheit.
+This is a simple C++ program that checks whether a given number is a
+prime number or not.
 
-Features
+A prime number is a number greater than 1 that is divisible only by 1
+and itself.
 
-- Accepts temperature input in Celsius.
-- Converts Celsius to Fahrenheit.
-- Displays the conversion result.
-- Uses C++ standard input and output.
+## Features
 
-Conversion Formula
+-   Accepts input from the user.
+-   Checks whether the number is prime.
+-   Displays the result.
+-   Handles numbers less than or equal to 1.
 
-The program uses the following formula:
+## Technologies Used
 
-Fahrenheit = (Celsius × 9/5) + 32
+-   C++
+-   iostream library
 
-Technologies Used
+## How to Run the Program
 
-- Programming Language: C++
-- Header File: "iostream"
+1.  Open the project in a C++ compiler or IDE.
+2.  Compile and run `main.cpp`.
+3.  Enter a number when prompted.
+4.  View the result.
 
-How to Run the Program
+## Example Output
 
-1. Clone or download this repository.
-2. Open the project in a C++ compiler or IDE.
-3. Compile "main.cpp".
-4. Run the compiled program.
-5. Enter a temperature in Celsius when prompted.
-6. View the equivalent temperature in Fahrenheit.
+``` text
+Enter a number: 7
+7 is a prime number.
+```
 
-Example Output
+## File Structure
 
-Enter temperature in Celsius: 25
-25°C = 77°F
-
-Project File Structure
-
-Celsius-to-Fahrenheit/
-│
+``` text
+Prime-Number-Checker/
 ├── main.cpp
 └── README.md
+```
 
-Author
+## Author
 
-Ariwayo Michael Korede
+Michael Korede
 
-Conclusion
+## License
 
-This project demonstrates the use of variables, user input, arithmetic operations, and output statements in C++ programming.
+This project is created for educational purposes.
